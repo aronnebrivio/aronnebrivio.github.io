@@ -19,7 +19,7 @@
   },
   "homepage": "https://aronnebrivio.dev",
   "devDependencies": {
-    "cssnano": "^10.0.1",
+    "cssnano": "^10.0.2",
     "html-minifier": "^5.5.2",
     "postcss": "^8.5.34",
     "postcss-cli": "^12.0.0",
